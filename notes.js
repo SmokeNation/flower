@@ -21,7 +21,7 @@ window.FLOWERS_NOTES = {
   to: "",
   from: "",
   messages: [
-    "If you ask me, I bet they'd probably really like it if you do.",
-    "This website is open source, and you can make your own version for a loved one.",
+    "শুভ জন্মদিন, ঝর্ণা। আল্লাহ আপনার মনের সব আশা পূরণ করুন এবং আপনার জীবন সুখ, শান্তি ও বরকতে ভরিয়ে দিন। আল্লাহ আপনাকে সবসময় সুস্থ রাখুন, জীবনের প্রতিটি পদক্ষেপে সফলতা দান করুন। আপনার মুখের হাসি যেন কখনো ম্লান না হয় এবং আগামীর দিনগুলো আরও সুন্দর হয়ে উঠুক। আমিন। 🌸 ",
+    "made by kaleem",
   ],
 };
