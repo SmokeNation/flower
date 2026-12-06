@@ -22,7 +22,7 @@ A small website for sharing personal messages with someone special, accompanied 
 
 Open `notes.js` and replace the example messages with your own.
 
-```javascript
+```js
 window.FLOWERS_NOTES = {
   to: "",
   from: "",
@@ -90,7 +90,20 @@ Add new images or fonts to `assets/` and reference them in your HTML or CSS. Inc
 
 ---
 
-## 03 · See it bloom
+## 03 · Add background music
+
+Place two MP4 files with audio in the `assets/` folder:
+
+- `song1.mp4`
+- `song2.mp4`
+
+Use songs you have permission to share. Tap **Play** on the website to start the music. The player plays both songs in order and repeats the playlist. Tap **Pause** to pause and **Play** to resume.
+
+Both files are included automatically when the site is published. Music starts on a tap because browsers may block autoplay with sound.
+
+---
+
+## 04 · See it bloom
 
 Save your changes and open `index.html` in a browser. Refresh the page whenever you make an edit.
 

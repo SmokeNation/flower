@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <!-- This asks search engines not to list the page. It does not make notes private. -->
     <meta name="robots" content="noindex, nofollow" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#f8f7f2" />
+    <meta name="theme-color" content="#151515" />
     <meta
       name="description"
       content="A little garden. A few words. Something to keep."
@@ -18,20 +18,22 @@
     <script defer src="js/gardens.js"></script>
     <script defer src="js/app.js"></script>
     <script defer src="js/theme.js"></script>
+    <script defer src="js/music.js"></script>
     <script defer src="js/canvas-renderer.js"></script>
     <script defer src="js/garden.js"></script>
   </head>
   <body>
     <main id="paper">
       <header class="masthead">
-        <span class="wordmark"
-          >হাই দুষ্টুমণি <button
+        <span class="wordmark">শুভ জন্মদিন, দুষ্টুমণি</span>
+        <div class="header-controls">
+          <button
             id="theme-toggle"
             class="theme-toggle"
             type="button"
-            aria-label="Switch to night mode"
-            aria-pressed="false"
-            title="Switch to night mode"
+            aria-label="Switch to day mode"
+            aria-pressed="true"
+            title="Switch to day mode"
           >
             <svg
               class="theme-moon"
@@ -52,8 +54,22 @@
               <path
                 d="M15.9 11.8C16.1 14.1 14.3 16 12.1 16.1C9.8 16.1 7.9 14.4 7.9 12.1C7.8 9.9 9.5 7.9 11.8 7.9C14 7.8 15.8 9.6 15.9 11.8Z M12 2.3L12.1 4.7 M18.9 5L17.3 6.8 M21.6 12.1L19.2 12 M18.8 19L17.1 17.2 M11.8 21.7L11.9 19.2 M4.9 18.8L6.8 17.1 M2.4 11.8L4.8 11.9 M5.1 4.9L6.7 6.8"
               />
-            </svg></button
-        ></span>
+            </svg></button>
+          <div class="music-control">
+            <button id="music-toggle" class="music-toggle" type="button"
+              aria-label="Play music" title="Play music">
+              <svg class="music-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M9 5l11 7-11 7z" />
+              </svg>
+              <svg class="music-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden>
+                <path d="M9 5v14M15 5v14" />
+              </svg>
+              <span id="music-label">Play</span>
+            </button>
+            <span id="music-status" class="music-status" role="status"></span>
+          </div>
+        </div>
+        <audio id="background-music" preload="none" hidden></audio>
       </header>
       <section id="letter" class="letter" aria-label="Your notes">
         <p id="note-to" class="salutation" hidden></p>

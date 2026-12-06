@@ -111,7 +111,8 @@ button[hidden],
   left: 42px;
   right: 42px;
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  gap: 12px;
   justify-content: space-between;
   z-index: 5;
   font-size: 11px;
@@ -123,27 +124,32 @@ button[hidden],
   color: var(--ink);
   text-decoration: none;
   letter-spacing: -0.06em;
-  padding-right: 29px;
+  min-width: 0;
+}
+.header-controls {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
 }
 .theme-toggle {
-  position: absolute;
-  left: calc(100% - 28px);
-  top: 50%;
-  transform: translateY(-54%);
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
-  padding: 10px;
-  border: 0;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid var(--line);
   border-radius: 50%;
   background: transparent;
   color: var(--ink);
 }
+.theme-toggle:hover {
+  border-color: var(--ink);
+}
 .theme-toggle svg {
   display: block;
-  width: 17px;
-  height: 17px;
+  width: 22px;
+  height: 22px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.35;
@@ -434,4 +440,66 @@ body.long-note .letter {
     15px/1.6 Typewriter,
     monospace;
   overflow-wrap: anywhere;
+}
+
+/* Optional background music player. */
+.music-control {
+  align-self: center;
+  position: relative;
+  flex-shrink: 0;
+
+}
+.music-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.music-toggle:hover {
+  border-color: var(--ink);
+}
+.music-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.music-toggle .music-play {
+  fill: currentColor;
+}
+.music-status {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  padding-top: 5px;
+  width: max-content;
+  max-width: 145px;
+  color: var(--caption);
+  font-size: 10px;
+  text-align: right;
+}
+
+@media (max-width: 380px) {
+  .masthead {
+    left: 16px;
+    right: 16px;
+    gap: 8px;
+  }
+  .wordmark {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .header-controls {
+    gap: 6px;
+  }
 }
